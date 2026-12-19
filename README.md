@@ -6,6 +6,6 @@
 
 - [创作委托](PROMPT.md) · [参考入口](REFERENCES.md) · [协作范围](AGENTS.md)
 
-在已配置的 gpu39 工作树内，用 `bash tools/start.sh check` 自检，用 `bash tools/start.sh` 进入交互式 Codex。启动不自动发布任务。CLI 的工程写入限定在当前目录，GPU 入口仅运行只读状态查询与无外网的 Blender 渲染。项目运行时及网络工具由本机提供。
+在已配置的 gpu39 工作树内用 `bash tools/start.sh` 进入交互式 Codex，发送「请阅读 PROMPT.md 和 AGENTS.md，开始制作」。沿用服务器现有权限，工作范围按协作说明执行。可用 `bash tools/start.sh check` 另行测试 CUDA 出图及登录状态。项目运行时及网络工具由本机提供。
 
 工作目录中的私人旅行影像、参考图、下载缓存、第三方软件与大体积中间文件不随仓库发布。
