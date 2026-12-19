@@ -1,0 +1,3 @@
+#!/bin/bash
+if [[ -n ${FILM_SOCKET:-} ]]; then exec /usr/bin/python3 "$(dirname "$(readlink -f "$0")")/gpu.py" nvidia-smi "$@"; fi
+exec /usr/bin/nvidia-smi "$@"

@@ -10,6 +10,7 @@ exe="$d/runtime/blender-5.2.6-linux-x64/blender"
 case "${0##*/}" in
  py312) exe="$d/runtime/cpython-3.12.16-linux-x86_64-gnu/bin/python3";;
  render)
+ if [[ -n ${FILM_SOCKET:-} ]]; then exec /usr/bin/python3 "$r/tools/gpu.py" render "$@"; fi
  if [[ -z "${CUDA_VISIBLE_DEVICES:-}" ]]; then
   gpu=$(nvidia-smi --query-gpu=uuid,memory.free,utilization.gpu --format=csv,noheader,nounits | awk -F, '$2+0>10500 && $3+0<5 {print $1;exit}')
   test -n "$gpu" || { echo 'No idle GPU' >&2; exit 1; }
