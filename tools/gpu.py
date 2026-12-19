@@ -52,6 +52,8 @@ if __name__ == "__main__":
         os.umask(0o077)
         with Server(SOCK, Handler) as server: server.serve_forever()
     else:
+        import signal
+        signal.signal(signal.SIGPIPE, signal.SIG_DFL)
         with socket.socket(socket.AF_UNIX) as s:
             s.connect(SOCK)
             msg = dict(cwd=os.getcwd(),tool=sys.argv[1],args=sys.argv[2:],gpu=os.getenv("CUDA_VISIBLE_DEVICES",""))
