@@ -1,0 +1,32 @@
+name: Publish the 4K film
+on:
+  push:
+    branches: [film-4k]
+    paths: [cinema/4K/SHA256SUMS]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: cinema/4K
+      - name: Verify and join the public video
+        run: |
+          set -euo pipefail
+          sha256sum --quiet -c cinema/4K/SHA256SUMS
+          cat cinema/4K/reel-?? > Impressions-of-Norway-4K.mp4
+          echo 'e949a3c19d160d8b6d3b5a6ff4290f6c1a926d647cdea73916bc5db76be72c9c  Impressions-of-Norway-4K.mp4' | tee SHA256SUMS-4K.txt | sha256sum -c -
+      - name: Attach the verified film
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create norway-4k Impressions-of-Norway-4K.mp4 SHA256SUMS-4K.txt \
+            --repo "$GITHUB_REPOSITORY" --target 44fe02732c9c22230b7d4a4fe8a0deee313db638 \
+            --title "挪威印象 · Impressions of Norway · 4K" \
+            --notes "3840 × 2160 · HEVC Main 10 · 24 fps · 50 s · AAC stereo · 883.7 MB
+
+          原生 4K 画面与公开版混音。地形 © Kartverket via Mapterhorn · Copernicus DEM · 地图 © OpenStreetMap contributors。详见[来源与许可](https://github.com/Westlife-Engineering/Northern-Europe/blob/main/notes/来源与许可.md)。"
