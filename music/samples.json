@@ -1,0 +1,1532 @@
+[
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1418986,
+  "sha": "b211ad1819eb55a5fd973f10057328d0644eb985",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%231_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_As1_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 34
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1109786,
+  "sha": "d38b94d58bef86f05ab387a6f13a1279e1327729",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%232_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_As2_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 46
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 691094,
+  "sha": "fedcdbbd780dd9aa1e7b75f54301495b30453573",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%233_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_As3_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 58
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 339042,
+  "sha": "ee03a175b140e4cc75feb490c1f90fad2ec8ddc2",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_A%234_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_As4_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 70
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3515478,
+  "sha": "9cee2a84ee7121af23fdfb5f7c1f53b3053b4a51",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C1_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_C1_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 24
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1807522,
+  "sha": "086a2c7ffc1097a4809cdc3ec100075d2530a231",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C2_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_C2_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 36
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1382798,
+  "sha": "3ac7ac020fc58cf16430fc249e5776d9c4a71702",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C3_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_C3_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 48
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 775134,
+  "sha": "7118eaa188436970e23b28019b5b6e7fe6a1b5ef",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C4_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_C4_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 60
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 366550,
+  "sha": "b70f08e86b506b0f9df03a47a6ba34669e41328b",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_C5_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_C5_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 72
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3182430,
+  "sha": "1e67eb61e5f936700f4e84b41861f909538dcb09",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D1_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_D1_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 26
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1177714,
+  "sha": "8a93ae8df0eab0abb07ec302ee66d3af2f1bc2b5",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D2_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_D2_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 38
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1008386,
+  "sha": "a8df549257d80a918dda9387aa2d7f53786b0287",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D3_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_D3_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 50
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 955322,
+  "sha": "3135cb1ae0a767f1f474e94b01f8898222ab6138",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D4_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_D4_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 62
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 460266,
+  "sha": "eafa57ed115d029e114bf87cbacf71d017882e39",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_D5_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_D5_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 74
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 2516318,
+  "sha": "86d3106527ace3998169775ad3aba9350fc9f4a6",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E1_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_E1_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 28
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1371190,
+  "sha": "e8cf7b7dfe1d61ad6e15631c8484d2a4f35a2d96",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E2_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_E2_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 40
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1177490,
+  "sha": "4ca727d26035e15870489c41951bc7bf17d61391",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E3_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_E3_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 52
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 723350,
+  "sha": "ff735f749015cb839cc19d05160980be81b01ed2",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E4_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_E4_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 64
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 284994,
+  "sha": "d5b9596f1c57827e24ac83af8b5b771d94d90509",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_E5_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_E5_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 76
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1473982,
+  "sha": "9f553128395fda405728daebc3cbc192e870c3a5",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%231_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Fs1_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 30
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1587074,
+  "sha": "d690855e9896841c1c82de319800825d6ff61115",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%232_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Fs2_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 42
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1166902,
+  "sha": "6acda3cc4955b5d1b686d2f5cbeecf2db2f2589e",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%233_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Fs3_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 54
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 517414,
+  "sha": "b5bf52a9f4ad87f207e57ff49b8b1f10a547b451",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%234_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Fs4_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 66
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 276122,
+  "sha": "76504ef8d7a3341c058908722182ec27897a7755",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_F%235_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Fs5_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 78
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3231918,
+  "sha": "691bfbe099104ef3910d8f1225a9e10d32db9a57",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%231_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Gs1_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 32
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 1327638,
+  "sha": "5ad39e9e388015c8f0d11fc4b3bf42dd67f43c79",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%232_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Gs2_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 44
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 718130,
+  "sha": "643f972c49a88612cf992d9acd391b2ac896a6fc",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%233_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Gs3_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 56
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 348666,
+  "sha": "6c09e7c12f91e81d3f8d5defe14b9dba9fdbf372",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%234_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Gs4_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 68
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 222890,
+  "sha": "1ce2b60342e5607ffaedac7fdc32898dd4b38804",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Composite%20Chordophones/Folk%20Harp/EWHarp_Normal_G%235_v2_RR1.wav",
+  "file": "refs/score/harp/EWHarp_Normal_Gs5_v2_RR1.wav",
+  "part": "harp",
+  "nominal": 80
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 6738508,
+  "sha": "2b7dc07f9cf419c59989cbab5e42101a7be7856b",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_A%231_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_As1_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 34
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 5128276,
+  "sha": "b6728f1b35b038fc3859d2da0302b65c08520b89",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_A%232_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_As2_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 46
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3241714,
+  "sha": "d7be074de79b629e9d898397bd6e3abbe3f1de08",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_A%233_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_As3_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 58
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3868780,
+  "sha": "67798d47f4b044dc272f09b831b3ef7691cef3bb",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_A%234_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_As4_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 70
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 2478304,
+  "sha": "8127d1bc8865b6ab3f43e6a4386dbb858260046e",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_A%235_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_As5_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 82
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 7368994,
+  "sha": "f341a21eec0e406b32de9ba94e2845991aa2536f",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_C2_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_C2_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 36
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 5150932,
+  "sha": "8ef76a88e25aebe3d1f3dc26099289900b3650d8",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_C3_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_C3_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 48
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 2260822,
+  "sha": "5f80e0d82e670ab294d58ac9373b4156f2b6d611",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_C4_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_C4_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 60
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3389992,
+  "sha": "d4e3e6c40762d902e249fe93aa4bd492962fb40c",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_C5_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_C5_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 72
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 2162200,
+  "sha": "f26dc99b20c0baf1620a748c68ea00909e8cef3f",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_C6_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_C6_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 84
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 5602936,
+  "sha": "f177280255165a728d268c913c1d7e7326cc853a",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_D2_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_D2_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 38
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 5245528,
+  "sha": "7bbddabf76cd7cf74e9fc0bf23780d2cd76bfbac",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_D3_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_D3_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 50
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 2954788,
+  "sha": "4984e6295e6c221c49373dfef84c7b79e5f8ea4a",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_D4_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_D4_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 62
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 2885092,
+  "sha": "dba636952f84eaa11707230ed9c4c71c0185fb0d",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_D5_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_D5_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 74
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 4884436,
+  "sha": "639cff00ebac6d76f8acb6e5f4d99075933d16fc",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_E2_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_E2_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 40
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 4417408,
+  "sha": "a831ea6bb534d95082b5186d064f3dcf34faad03",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_E3_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_E3_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 52
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3023128,
+  "sha": "7ea42b329ed1c287e50c0d7d6346512b22dc4a33",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_E4_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_E4_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 64
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3240688,
+  "sha": "e57cf75170c75a7af57bb07b5ef069ee25300f67",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_E5_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_E5_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 76
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 4332820,
+  "sha": "3002bfd9d03cdd80242e8d28db7de6f1534cd376",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_F%232_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_Fs2_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 42
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3541834,
+  "sha": "53134a84b09d23c541862b975a7f34758810e3b5",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_F%233_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_Fs3_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 54
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 2991538,
+  "sha": "aacdd412d3ae2af135234ee84ac65dc8e2d90cb6",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_F%234_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_Fs4_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 66
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3119662,
+  "sha": "ad21826f6d55fedc52b406bad4137d93f9c32e41",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_F%235_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_Fs5_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 78
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 4499950,
+  "sha": "6bf3d90bafef91545f26df99726ebe9badcf677d",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_G%232_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_Gs2_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 44
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 5066104,
+  "sha": "6fb1ae6c7747b0ff4524bfe61c4105faf6e28715",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_G%233_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_Gs3_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 56
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3542596,
+  "sha": "23a9b08346353bc378da75c7eaf71ce817f5e366",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_G%234_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_Gs4_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 68
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 2476816,
+  "sha": "b3ea8bf8edd56bb3923dcfa827d426dcc9f3329e",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_G%235_vl2_rr1.wav",
+  "file": "refs/score/key/JHPiano_NoSus_Close_Gs5_vl2_rr1.wav",
+  "part": "key",
+  "nominal": 80
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 11013736,
+  "sha": "28fb743be468c9fa930c05948b4e7916e53aaba4",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%231_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_As1_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 34
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 7713166,
+  "sha": "eee7af318572e8cfe274ecdf26f280ada7ff4730",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%232_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_As2_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 46
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 9503602,
+  "sha": "bcd87fc2c02037a40345ab600bbda280b3696c0a",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%233_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_As3_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 58
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 6567808,
+  "sha": "3042a43ebb25349ab597e49586f4218c6a7c55d8",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%234_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_As4_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 70
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 3816502,
+  "sha": "d1df9d09c61170701247ce0feeca223c7f9d5e4b",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_A%235_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_As5_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 82
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 8435152,
+  "sha": "b462e67751ea92893b46650c8d9c052e77dcf2f1",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C2_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_C2_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 36
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 7464676,
+  "sha": "d413df8f62fe20165777ff8ee5d3163471ee7837",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C3_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_C3_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 48
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 8362948,
+  "sha": "8a98b9adf092d11585c401889f4cc58c773e798b",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C4_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_C4_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 60
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 7638298,
+  "sha": "c53e8471e2859bca1b75221f1ae2e94e66248ba8",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C5_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_C5_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 72
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 4620946,
+  "sha": "fa875a5ea095d34ebb68009958e4644a24a8cce7",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_C6_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_C6_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 84
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 9092986,
+  "sha": "c34e3f61d8368f58ee441289e50578ae1bac8ba6",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_D2_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_D2_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 38
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 8216098,
+  "sha": "4d4e354eb7a9b2493cf03666df689c0d502375c4",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_D3_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_D3_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 50
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 6815290,
+  "sha": "44b8f032ed434d66b9d463b1ea2bc9a10bf6901a",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_D4_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_D4_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 62
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 5762050,
+  "sha": "432296fc6ab1a514830392712347cf7a692eb6e0",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_D5_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_D5_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 74
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 8694034,
+  "sha": "72a4116e0be18cf35d2c7dbc1b54beb533cb90e8",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_E2_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_E2_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 40
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 7590154,
+  "sha": "55c2d83a277a9696cf12f21e56d2aef9f5272590",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_E3_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_E3_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 52
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 7459204,
+  "sha": "ee2f164523644c060b4dafcf8186953784f19a1e",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_E4_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_E4_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 64
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 5079244,
+  "sha": "e09ab4c6eeb5422e49e3512be24e7a2e0237aad4",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_E5_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_E5_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 76
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 9579706,
+  "sha": "8caf9faed0082e8fb8f1bbec0b64b5ecfefaedbb",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_F%232_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_Fs2_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 42
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 8983726,
+  "sha": "a2c9cde1fa857a04ba08dd9fca6c16e0deb40206",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_F%233_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_Fs3_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 54
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 7360438,
+  "sha": "b6d3570f9d385f9bde8ffcf9e86bf794be8c3035",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_F%234_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_Fs4_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 66
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 4605910,
+  "sha": "9879a49ea5a19775e19764d3d191f27e2eba4fd2",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_F%235_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_Fs5_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 78
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 8868796,
+  "sha": "0b7a09f089c6978e90f0c069bc659d93e016be51",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_G%232_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_Gs2_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 44
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 8390056,
+  "sha": "6cc5b8f2d013750cb3711dff8e3feb0076d3b8ee",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_G%233_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_Gs3_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 56
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 6730624,
+  "sha": "731e99facad96dc0f66a1ef01282a3d667d84ce3",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_G%234_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_Gs4_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 68
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 4346164,
+  "sha": "d3f4ece960ea52e2bdf57432b5851fc082f35fb3",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/Sus/JHPiano_Sus_Close_G%235_vl3_rr1.wav",
+  "file": "refs/score/sustain/JHPiano_Sus_Close_Gs5_vl3_rr1.wav",
+  "part": "sustain",
+  "nominal": 80
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 7048,
+  "sha": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/LICENSE",
+  "file": "refs/score/VCSL-LICENSE.txt",
+  "part": null,
+  "nominal": null
+ },
+ {
+  "repo": "VCSL",
+  "commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+  "size": 4365,
+  "sha": "655eaa2be2a415dfa526bf6e7729aa40590ac0e8",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VCSL@master/README.md",
+  "file": "refs/score/VCSL-README.md.txt",
+  "part": null,
+  "nominal": null
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 6555,
+  "sha": "670154e3538863b2d9891fd5483160fbdfc89164",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/LICENSE",
+  "file": "refs/score/VSCO-2-CE-LICENSE.txt",
+  "part": null,
+  "nominal": null
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 751,
+  "sha": "64362229eaee3d93aae6cb86446b6b5f4f0a1170",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/README.md",
+  "file": "refs/score/VSCO-2-CE-README.md.txt",
+  "part": null,
+  "nominal": null
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1838,
+  "sha": "72e2bfeac69f91a77497254c4991a3c5fbb87bfb",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Readme.txt",
+  "file": "refs/score/VSCO-2-CE-Readme.txt.txt",
+  "part": null,
+  "nominal": null
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2336738,
+  "sha": "76df6b474aff133b2ac9d96bf2466cb6fd865c72",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_A2_v1_1.wav",
+  "file": "refs/score/vc/susvib_A2_v1_1.wav",
+  "part": "vc",
+  "nominal": 45
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2372492,
+  "sha": "d6a4a2d1a688c6ccb4e1e1a56b878c9c93df468b",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_B1_v1_1.wav",
+  "file": "refs/score/vc/susvib_B1_v1_1.wav",
+  "part": "vc",
+  "nominal": 35
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1690082,
+  "sha": "16d846690d7c4d385f3cfc8f1fe25873d6bd5b01",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_B3_v1_1.wav",
+  "file": "refs/score/vc/susvib_B3_v1_1.wav",
+  "part": "vc",
+  "nominal": 59
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2347376,
+  "sha": "ff87d1ae488d87189f33a0d18550d3bcde012f3d",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_C1_v1_1.wav",
+  "file": "refs/score/vc/susvib_C1_v1_1.wav",
+  "part": "vc",
+  "nominal": 24
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2444174,
+  "sha": "73ccb5dc2cc2a07926a1c41aa3c5621b19f420bf",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_C3_v1_1.wav",
+  "file": "refs/score/vc/susvib_C3_v1_1.wav",
+  "part": "vc",
+  "nominal": 48
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2550956,
+  "sha": "8076f809d4f6a8057f3835e12d22751a25e39252",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_D2_v1_1.wav",
+  "file": "refs/score/vc/susvib_D2_v1_1.wav",
+  "part": "vc",
+  "nominal": 38
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2153228,
+  "sha": "e1125afc13def9b43e4612cdcebd11b99fce20cc",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_D4_v1_1.wav",
+  "file": "refs/score/vc/susvib_D4_v1_1.wav",
+  "part": "vc",
+  "nominal": 62
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2468348,
+  "sha": "fcd27d29a8c0d520539cef6aad659bf9006ae730",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_E1_v1_1.wav",
+  "file": "refs/score/vc/susvib_E1_v1_1.wav",
+  "part": "vc",
+  "nominal": 28
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2439512,
+  "sha": "d5756d400ce67b25c332e04061dd9f32dc89d283",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_E1_v1_2.wav",
+  "file": "refs/score/vc/susvib_E1_v1_2.wav",
+  "part": "vc",
+  "nominal": 28
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2456672,
+  "sha": "63f4d6df3a25fb95f417b5d45b5f8bf6a11107bf",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_E3_v1_1.wav",
+  "file": "refs/score/vc/susvib_E3_v1_1.wav",
+  "part": "vc",
+  "nominal": 52
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2186012,
+  "sha": "78f52c49ddc8a357657d92b05cd89f15beb6c717",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_F2_v1_1.wav",
+  "file": "refs/score/vc/susvib_F2_v1_1.wav",
+  "part": "vc",
+  "nominal": 41
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1922948,
+  "sha": "7f39cccecb392eaa0ff4c94e3607dc2294458a30",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_F4_v1_1.wav",
+  "file": "refs/score/vc/susvib_F4_v1_1.wav",
+  "part": "vc",
+  "nominal": 65
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2161700,
+  "sha": "42a2731d11a4749c3026f0618e21a8c9370c2024",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_G1_v1_1.wav",
+  "file": "refs/score/vc/susvib_G1_v1_1.wav",
+  "part": "vc",
+  "nominal": 31
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2431598,
+  "sha": "7880157fbb8e57fb0b7a694b8569701bc0d942ea",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Cello%20Section/susvib/susvib_G3_v1_1.wav",
+  "file": "refs/score/vc/susvib_G3_v1_1.wav",
+  "part": "vc",
+  "nominal": 55
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1861432,
+  "sha": "7cf00f069ec3bcd2168ab3bf323528ccad07444c",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_A%230_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_As0_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 22
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1249496,
+  "sha": "1bffe0476c289a25c3404d023a37e26d473dee48",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_A1_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_A1_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 33
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1596108,
+  "sha": "1fa75f0eabf6637e3b64eedc7bcbda664b7bd5c9",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_B2_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_B2_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 47
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1162724,
+  "sha": "6c81a4f26d83527e775f705a8888cde24224e75e",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_C%232_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_Cs2_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 37
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1458252,
+  "sha": "e8b4cd7952603319926b7ad8d1ac363c07f61a67",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_C1_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 24
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2548840,
+  "sha": "efc144474b11569f4c40c48b3b112d068d038274",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_D1_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_D1_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 26
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2852456,
+  "sha": "3ec46c827e37588c7f5eed288055e85b75171a08",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_E0_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_E0_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 16
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2824612,
+  "sha": "bfa40160c441f0b4ef4fb964a05434ba79513c10",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_E1_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_E1_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 28
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1356572,
+  "sha": "b419330c6a748a8b4aa1cf2c3cffb04da87ec22a",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_E2_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_E2_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 40
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2224156,
+  "sha": "6ad421289478178f9e3bec82ae206bebb7ce5292",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_F%230_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_Fs0_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 18
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1322048,
+  "sha": "7bcbf7236cdee6c05b998b43bfe3d845d8a07837",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_F%231_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_Fs1_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 30
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1342128,
+  "sha": "a7fb50754e56af940300a7af2f834f3635d2228d",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_G%231_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_Gs1_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 32
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1630016,
+  "sha": "c9eb10a6d480739d47e232f70f99b7441cd2ca4f",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_G%232_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_Gs2_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 44
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1881520,
+  "sha": "1a0f1864681c12fbc9a0dd8ca118754e95bb20c6",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Contrabass/SusNV/BKCtbss_SusNV_G0_v1_rr1.wav",
+  "file": "refs/score/cb/BKCtbss_SusNV_G0_v1_rr1.wav",
+  "part": "cb",
+  "nominal": 19
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2911130,
+  "sha": "7122b440f4dbd148a81319fca1d04a550710cef3",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A3_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_A3_p.wav",
+  "part": "solo",
+  "nominal": 57
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2612122,
+  "sha": "e8667671328e1cfcd769a7624c26fac133ad7b0f",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A4_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_A4_p.wav",
+  "part": "solo",
+  "nominal": 69
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2562122,
+  "sha": "5eb8185d8ca9b3f34110654c2779e587de513921",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A5_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_A5_p.wav",
+  "part": "solo",
+  "nominal": 81
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2614110,
+  "sha": "32e4646793f68c897271fb7f97887c95dbaf59fc",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_A6_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_A6_p.wav",
+  "part": "solo",
+  "nominal": 93
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 3096650,
+  "sha": "9f876cafa572a8719e2e93fc994c5303992b8e62",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C4_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_C4_p.wav",
+  "part": "solo",
+  "nominal": 60
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2498790,
+  "sha": "71f0671d77cf8b79ce1a18ba20d9661e24f086fc",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C5_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_C5_p.wav",
+  "part": "solo",
+  "nominal": 72
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2358906,
+  "sha": "33bc7e87816637462d6e174da9949eb9b5e45ef4",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C6_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_C6_p.wav",
+  "part": "solo",
+  "nominal": 84
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2274706,
+  "sha": "bc1f4c13bb7c9693f7c5ef5a44bfe27463aa8cda",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_C7_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_C7_p.wav",
+  "part": "solo",
+  "nominal": 96
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2600174,
+  "sha": "99279ebc21258ab48aae6eb63d1eb7538f28d306",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E4_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_E4_p.wav",
+  "part": "solo",
+  "nominal": 64
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2517094,
+  "sha": "670865e19772aceab538850ea7a0d1a86024d955",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E5_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_E5_p.wav",
+  "part": "solo",
+  "nominal": 76
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2514702,
+  "sha": "52407eb061956458643424aa623998ee43ce5136",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_E6_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_E6_p.wav",
+  "part": "solo",
+  "nominal": 88
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2788822,
+  "sha": "bc5f7d33610abbc3000f432562f36063f1d3d725",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G3_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_G3_p.wav",
+  "part": "solo",
+  "nominal": 55
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2594066,
+  "sha": "7324564c663bf239802020287c217b27c76b8142",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G4_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_G4_p.wav",
+  "part": "solo",
+  "nominal": 67
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2596714,
+  "sha": "a0ac97ce56dcbfb7b622abd2aa3c61678053f791",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G5_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_G5_p.wav",
+  "part": "solo",
+  "nominal": 79
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2417222,
+  "sha": "eca2508aa84cef89ee2002953d3b5f9867d53802",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Solo%20Violin/Arco%20Vib/LLVln_ArcoVib_G6_p.wav",
+  "file": "refs/score/solo/LLVln_ArcoVib_G6_p.wav",
+  "part": "solo",
+  "nominal": 91
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2491352,
+  "sha": "a57d0e5e328257ef14a3dd09b1debea045671527",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_A3_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_A3_v1_1.wav",
+  "part": "va",
+  "nominal": 57
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2861510,
+  "sha": "86e2428bca77c49d795e5e3d5be7dd9b022fce65",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_B2_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_B2_v1_1.wav",
+  "part": "va",
+  "nominal": 47
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2203118,
+  "sha": "66520dad5b544b8e93c48e0f3aa941b3e85bc633",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_B4_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_B4_v1_1.wav",
+  "part": "va",
+  "nominal": 71
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2642360,
+  "sha": "b1cfb66c1ab03bdb9adac7e347b427bc61524b94",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_C2_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_C2_v1_1.wav",
+  "part": "va",
+  "nominal": 36
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2289656,
+  "sha": "a88aa6006bbc4ad1b25e4f08eb2d8ac974a7097f",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_C4_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_C4_v1_1.wav",
+  "part": "va",
+  "nominal": 60
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2359898,
+  "sha": "d508161e1c7a255d291f1d32f9605a9c215357aa",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_D2_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_D2_v1_1.wav",
+  "part": "va",
+  "nominal": 38
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2789648,
+  "sha": "9a3a65b93d871964a666d6a86deec4d29425d828",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_D3_v1_1.wav",
+  "part": "va",
+  "nominal": 50
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2087798,
+  "sha": "57d1de0867673e6861f318c01ed3358ffbff2996",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_D5_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_D5_v1_1.wav",
+  "part": "va",
+  "nominal": 74
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2520044,
+  "sha": "6401156b3518b6f39e95fdaefc74cc814d6aceb2",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_E2_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_E2_v1_1.wav",
+  "part": "va",
+  "nominal": 40
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2044358,
+  "sha": "c97e8f4eeffe3fd94afeb8a3d32099105ab270d2",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_E4_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_E4_v1_1.wav",
+  "part": "va",
+  "nominal": 64
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2487818,
+  "sha": "f9e0fa27802046cf9ed1e6b5625b6a815b3c09e8",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_F3_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_F3_v1_1.wav",
+  "part": "va",
+  "nominal": 53
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2001644,
+  "sha": "7c6dbafbe1f5de539b5861515f1bf39987e354cb",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_G2_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_G2_v1_1.wav",
+  "part": "va",
+  "nominal": 43
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2542586,
+  "sha": "2f34fb8b8826e09cf0427d1710b650a5c3dd3010",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Viola%20Section/susvib/ViolaEns_susvib_G4_v1_1.wav",
+  "file": "refs/score/va/ViolaEns_susvib_G4_v1_1.wav",
+  "part": "va",
+  "nominal": 67
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1979216,
+  "sha": "b86c2e7000da2a80466196acca2ddbdf6cf83fe8",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_A2_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_A2_v1.wav",
+  "part": "vn",
+  "nominal": 45
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1890316,
+  "sha": "ec84b89a4b93ecdc7e23d0c023b897b6f151bca7",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_A3_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_A3_v1.wav",
+  "part": "vn",
+  "nominal": 57
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2314360,
+  "sha": "c2bdf89eed02c0e7fbb11b52799ac62276787ff8",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_B2_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_B2_v1.wav",
+  "part": "vn",
+  "nominal": 47
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2056964,
+  "sha": "8e22cb66ba5bccb4df68decf98139b3008733e8a",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_B4_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_B4_v1.wav",
+  "part": "vn",
+  "nominal": 71
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2063320,
+  "sha": "6d81fcafba04ca992a8b85665a56e60337929ce0",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_C4_v1.wav",
+  "part": "vn",
+  "nominal": 60
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2061808,
+  "sha": "e47f9a53d487475fb049039ca7846e11c1ff830a",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_D3_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_D3_v1.wav",
+  "part": "vn",
+  "nominal": 50
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2116352,
+  "sha": "fa455a7f8fe8c5c00b36c8e131bbc340204ae1c8",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_D5_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_D5_v1.wav",
+  "part": "vn",
+  "nominal": 74
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2315540,
+  "sha": "838b43d3c9e763898817869d411ab26463b7464f",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_E4_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_E4_v1.wav",
+  "part": "vn",
+  "nominal": 64
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 1585612,
+  "sha": "996ca7e6b1d9541d2f2fd7f53ba88294693893e7",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_Fs3_v1.wav",
+  "part": "vn",
+  "nominal": 54
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2341712,
+  "sha": "e2de84e8b912dbfb8df3efe7b8ee241e2bcfa027",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_G2_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_G2_v1.wav",
+  "part": "vn",
+  "nominal": 43
+ },
+ {
+  "repo": "VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "size": 2330236,
+  "sha": "81d3994ebbf467cbbc88bb2d2ad0dd94d96e7e04",
+  "url": "https://cdn.jsdelivr.net/gh/sgossner/VSCO-2-CE@master/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v1.wav",
+  "file": "refs/score/vn/VlnEns_susVib_G4_v1.wav",
+  "part": "vn",
+  "nominal": 67
+ }
+]

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>挪威印象 · 实景对照</title>
+<style>
+@font-face{font-family:LocalCJK;src:url("../refs/type/NotoSansCJKsc-Regular.otf") format("opentype");font-display:swap}
+:root{color-scheme:dark;--fg:#eff2eb;--line:#364442;--mint:#b9dbcb;--low:#95a6a3}
+*{box-sizing:border-box}
+body{margin:0;background:#101819;color:var(--fg);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Noto Sans CJK SC","Microsoft Yahei",LocalCJK,sans-serif}
+main{max-width:2380px;margin:auto;padding:min(2vw,32px) 3vw 3em}
+small,kbd,.index{color:var(--low);font:12px/1.4 ui-monospace,LocalCJK,monospace;letter-spacing:.04em}
+a{color:var(--mint);text-decoration-thickness:1px;text-underline-offset:4px}
+header,.controls,.tools,figcaption,footer,.move{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header{padding:0 0 22px;border-bottom:1px solid var(--line)}
+header span{font:22px Georgia,"Noto Serif CJK SC",LocalCJK,serif;letter-spacing:.13em}
+header i{color:#a0b7b2;font:italic 17px Georgia,serif;letter-spacing:.04em;margin-left:1em}
+.tools{gap:.42em}
+button,select{border:1px solid var(--line);background:#182222;color:#dfe6e1;border-radius:5px;padding:.45em .9em;font:inherit;cursor:pointer}
+button:hover,button:focus-visible,select:focus-visible{color:white;border-color:var(--mint)}
+button:disabled{opacity:.4;cursor:auto}
+button[aria-pressed=true]{background:var(--mint);color:#0a2422}
+.controls{margin:24px 0 16px;align-items:end}
+h1{font:400 clamp(22px,2.2vw,40px)/1.43 "Noto Serif CJK SC","STSong",LocalCJK,Georgia,serif;letter-spacing:.08em;margin:.18em 0 0}
+#g{color:var(--mint);margin-left:.75em;letter-spacing:.07em}
+#mainView{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+#mainView.stack{grid-template-columns:minmax(0,1fr)}
+figure{position:relative;margin:0;min-width:0}
+figcaption{padding:6px 0 9px;gap:.38em;font-size:.87em}
+figcaption span{color:#a4bbb5;overflow-wrap:anywhere}
+figcaption a{text-decoration:none}
+.viewport{position:relative;aspect-ratio:16/9;background:#080f10;overflow:hidden;cursor:grab;touch-action:none}
+.viewport:active{cursor:grabbing}
+img{display:block;position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;transform-origin:0 0;user-select:none;pointer-events:none}
+#info{margin:.95em 0 1.4em;color:#ccd6d0;font-size:1.04em;max-width:73em}
+#guide{font-size:.87em;color:#93a7a4}
+#ruler{display:flex;gap:4px;margin-top:1.6em;overflow:auto;padding-bottom:.4em;scrollbar-width:thin}
+#ruler button{min-width:47px;flex:1;border:none;border-radius:0;background:none;color:var(--low);font:13px/1.5 ui-monospace,LocalCJK,monospace;padding:9px 3px;border-top:2px solid var(--line)}
+#ruler button[aria-pressed=true]{color:var(--mint);border-top-color:var(--mint);background:#21302c}
+#ruler button:hover{border-top-color:#89a497}
+footer{margin-top:2em;border-top:1px solid var(--line);padding-top:1.4em;font-size:13px;color:var(--low);align-items:flex-start}
+#zoom{min-width:44px;text-align:center;font-size:14px;color:var(--mint)}
+@media(max-width:880px){#mainView{grid-template-columns:minmax(0,1fr)}header{padding-top:8px}header i{display:none}main{padding:12px}.controls{margin:12px 0}.tools{font-size:13px}#info{margin:.65em 0}footer{line-height:1.85}}
+</style></head>
+<body><main>
+<header><span>挪威印象<i>Impressions of Norway</i></span>
+<div class="tools"><button id="prev" aria-label="前一组">←</button><select id="choose" title="选择对照机位" aria-label="选择对照机位"></select><button id="next" aria-label="后一组">→</button></div></header>
+<div class="controls">
+<div><div class="index"><span id="ordinal"></span><span id="g" lang="no"></span></div><h1 id="name"></h1></div>
+<div class="tools">
+<button id="link" aria-pressed="true">联动</button><button id="stack" aria-pressed="false">上下排列</button>
+<button id="minus" aria-label="缩小">−</button><output id="zoom">1.0×</output><button id="plus" aria-label="放大">＋</button>
+<button id="native">原尺寸</button><button id="reset">复位</button>
+</div>
+</div>
+<div id="mainView">
+<figure><figcaption><b>实景参考</b><span id="credit"></span></figcaption><div class="viewport"><img id="left" alt="实景参考"></div></figure>
+<figure><figcaption><b id="print">三维成片</b><span id="time"></span></figcaption><div class="viewport"><img id="right" alt="Blender 渲染结果"></div></figure>
+</div>
+<div id="info" aria-live="polite"></div>
+<div id="guide">滚轮缩放，拖动查看细节，双击还原。取消联动可单独调整左右画面。按 ← 和 → 切换机位。</div>
+<nav id="ruler" aria-label="按帧号切换"></nav>
+<footer><div>仅供本地核对。实拍的光照、季节、视角与取景范围各有差异。<br>全片画面在三维场景内生成，左侧图像没有进入正片。</div>
+<div><a id="openL" target="_blank" rel="noopener noreferrer">打开参考原图</a>　 <a id="openR" target="_blank" rel="noopener noreferrer">打开右侧原图</a></div></footer>
+</main>
+<script>
+const frames=/*doc*/[];
+const el=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0');
+const views=['left','right'].map(id=>({img:el(id),box:el(id).parentNode,z:1,x:0,y:0}));
+let index=0, linked=true;
+function draw(v){
+ v.x=Math.min(0,Math.max(1-v.z,v.x));v.y=Math.min(0,Math.max(1-v.z,v.y));
+ v.img.style.transform='translate('+100*v.x+'%,'+100*v.y+'%) scale('+v.z+')';
+ el('zoom').value=v.z.toFixed(1)+'×';
+}
+function zoom(v,z,x=.5,y=.5){
+ z=Math.min(11,Math.max(1,z));
+ v.x=x-(x-v.x)*z/v.z;v.y=y-(y-v.y)*z/v.z;v.z=z;draw(v);
+}
+function reset(){for(const v of views)zoom(v,1)}
+function current(a){return linked?views:[a]}
+for(const v of views){
+ let last;
+ v.box.onwheel=e=>{
+  e.preventDefault();
+  const r=v.box.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  for(const p of current(v))zoom(p,p.z*Math.exp(-e.deltaY*.0018),x,y);
+ };
+ v.box.onpointerdown=e=>{v.box.setPointerCapture(e.pointerId);last=[e.clientX,e.clientY]};
+ v.box.onpointermove=e=>{
+  if(!last||!v.box.hasPointerCapture(e.pointerId))return;
+  for(const p of current(v)){p.x+=(e.clientX-last[0])/v.box.clientWidth;p.y+=(e.clientY-last[1])/v.box.clientHeight;draw(p)}
+  last=[e.clientX,e.clientY];
+ };
+ v.box.onpointerup=v.box.onpointercancel=()=>last=null;
+ v.box.ondblclick=reset;
+}
+el('link').onclick=()=>{linked=!linked;el('link').setAttribute('aria-pressed',linked);if(linked)reset()};
+el('stack').onclick=()=>{el('stack').setAttribute('aria-pressed',el('mainView').classList.toggle('stack'));reset()};
+el('native').onclick=()=>{for(const v of views)zoom(v,Math.max(v.img.naturalWidth/v.box.clientWidth,v.img.naturalHeight/v.box.clientHeight)/window.devicePixelRatio)};
+el('minus').onclick=()=>views.forEach(v=>zoom(v,v.z/1.5));el('plus').onclick=()=>views.forEach(v=>zoom(v,v.z*1.5));el('reset').onclick=reset;
+function show(i){
+ i=Math.min(frames.length-1,Math.max(0,i));index=i;
+ const d=frames[i],fr=d.f-1;
+ el('ordinal').textContent=pad(i+1)+'  /  '+frames.length;
+ el('g').textContent=d.group;
+ el('name').textContent=d.name;
+ el('print').textContent=d.f?'三维成片':'三维勘景';
+ el('time').textContent=d.f?('F '+String(d.f).padStart(4,'0')+'    ·    00:00:'+pad(Math.floor(fr/24))+':'+pad(fr%24)+'    ·    24 fps'):'正片外的角度';
+ el('info').textContent=d.note;
+ el('left').src=el('openL').href='../'+d.ref;el('right').src=el('openR').href='../'+d.rendered;
+ const c=el('credit');c.textContent=d.credit;
+ if(d.url){
+   const a=document.createElement('a');a.href=d.url;a.rel='noopener noreferrer';a.target='_blank';a.textContent=d.credit+' ↗';c.replaceChildren(a);
+ }
+ el('choose').value=i;
+ el('prev').disabled=i===0;el('next').disabled=i===frames.length-1;
+ Array.from(el('ruler').children).forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+ const strip=el('ruler'),btn=strip.children[i];
+ strip.scrollLeft=btn.offsetLeft-strip.offsetLeft-(strip.clientWidth-btn.offsetWidth)/2;
+ reset();location.hash='view-'+(i+1);
+}
+frames.forEach((d,i)=>{
+ const b=document.createElement('button');b.textContent=d.f?String(d.f).padStart(4,'0'):'勘景';
+ b.title=d.name;b.onclick=()=>show(i);el('ruler').append(b);
+ el('choose').add(new Option(pad(i+1)+'　'+d.name,i));
+});
+el('choose').onchange=e=>show(+e.target.value);
+el('prev').onclick=()=>show(index-1);el('next').onclick=()=>show(index+1);
+document.onkeydown=e=>{
+ if(e.target.tagName==='SELECT')return;
+ if(e.key==='ArrowRight')show(index+1);if(e.key==='ArrowLeft')show(index-1);if(e.key==='0')reset();
+};
+function restore(){let to=Number(location.hash.split('-')[1])||8;show(to-1)}
+window.onhashchange=()=>{if(location.hash!=='#view-'+(index+1))restore()};
+restore();
+</script></body></html>

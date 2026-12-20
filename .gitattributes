@@ -3,3 +3,7 @@
 *.jpg binary
 *.mp4 binary
 *.blend binary
+*.mid binary
+*.gz binary
+cinema/reel-* binary
+Norway-Walk.html binary

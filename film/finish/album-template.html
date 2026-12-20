@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>挪威印象 · 河谷手记</title>
+<style>
+:root{color-scheme:dark;--bg:#101b1b;--ink:#e9ede4;--sub:#aabcb4;--gold:#e7cf9e}
+*{box-sizing:border-box}body{margin:auto;width:min(94%,1510px);font:16px/1.7 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header,nav,footer,article,section{display:flex;align-items:center;justify-content:space-between;gap:1.1em}header{padding:1.1rem 0}
+h1,h2{font-weight:400;margin:0;font-family:Georgia,'Songti SC','Noto Serif CJK SC',serif;letter-spacing:.11em}
+h1{font-size:clamp(19px,1.8vw,29px)}h1 em{margin-left:1em;font-size:.75em;color:var(--sub);letter-spacing:.04em}
+button{background:transparent;color:var(--ink);padding:.35em .78em;border:1px solid #405151;cursor:pointer;font:inherit;border-radius:3px}
+button:hover,button:focus-visible{color:var(--gold);border-color:var(--gold)}
+#large{display:block;width:100%;height:min(52.875vw,66vh);object-fit:contain;background:#090f10;cursor:zoom-in}
+#large.zoom{position:fixed;inset:0;height:100%;width:100%;z-index:10;cursor:zoom-out}
+nav{font-size:.9rem;gap:.6em}#counter,small,footer{font-variant-numeric:tabular-nums;color:var(--sub)}article{justify-content:start;padding:1rem 0;gap:2em}
+#place{color:var(--gold);font:1.23em Georgia,serif}#caption{margin:0;max-width:50em}#label{min-width:13rem}
+section{overflow:auto;justify-content:start;gap:.34rem;padding-bottom:.6rem}
+section button{flex:none;display:block;padding:0;border:2px solid transparent;opacity:.65}
+button[aria-current=true]{border-color:var(--gold);opacity:1}
+section img{display:block;width:clamp(86px,8.8vw,136px)}footer{padding:1rem 0;border-top:1px solid #334744;font-size:12px;flex-wrap:wrap}
+@media(max-width:780px){h1 em{display:none}article{display:block}#caption{margin-top:.7rem}h2{font-size:1.25em}#large{height:auto;aspect-ratio:16/9}nav{font-size:13px}}
+</style></head><body>
+<header><h1>挪威印象<em lang="en">Impressions of Norway</em></h1><nav><button id="back" aria-label="上一幅">←</button><span id="counter"></span><button id="next" aria-label="下一幅">→</button></nav></header>
+<img id="large" alt="" tabindex="0" role="button">
+<article aria-live="polite"><div id="label"><div id="place"></div><h2 id="title"></h2></div><p id="caption"></p><small id="frame"></small></article>
+<section id="strip" aria-label="选择静帧"></section>
+<footer><span>河谷手记　·　左右方向键换景，点图放大</span><span>Blender Cycles　·　地形 © Kartverket via Mapterhorn &amp; Copernicus DEM　·　地图 © OpenStreetMap contributors</span></footer>
+<script>
+const data=/*STILLS*/[], el=id=>document.getElementById(id), photo=el('large'), pad=n=>('0'+n).slice(-2)
+let pos=0,startX=0
+const buttons=data.map(([f,p,t,c,src],i)=>{
+ const b=document.createElement('button'),img=new Image()
+ img.src='data:image/jpeg;base64,'+src;img.alt=t;b.append(img);b.onclick=()=>show(i);el('strip').append(b);return b
+})
+function show(i){
+ pos=(i+data.length)%data.length
+ let [f,p,t,c]=data[pos];photo.src=buttons[pos].firstChild.src;photo.alt=t
+ el('place').textContent=p;el('title').textContent=t;el('caption').textContent=c
+ el('frame').textContent='F'+String(f).padStart(4,'0')+'　'+((f-1)/24).toFixed(2)+' s'
+ el('counter').textContent=pad(pos+1)+' / '+data.length
+ buttons.forEach((b,k)=>b.setAttribute('aria-current',String(k===pos)))
+ const strip=el('strip'),b=buttons[pos];strip.scrollLeft+=b.getBoundingClientRect().left-strip.getBoundingClientRect().left-(strip.clientWidth-b.clientWidth)/2
+}
+el('back').onclick=()=>show(pos-1);el('next').onclick=()=>show(pos+1)
+photo.onclick=()=>photo.classList.toggle('zoom')
+photo.ontouchstart=e=>startX=e.changedTouches[0].clientX
+photo.ontouchend=e=>{let x=e.changedTouches[0].clientX-startX;if(Math.abs(x)>44)show(pos+(x<0?1:-1))}
+onkeydown=e=>{
+ if(e.key==='ArrowRight')show(pos+1)
+ if(e.key==='ArrowLeft')show(pos-1)
+ if(e.key==='Escape')photo.classList.remove('zoom')
+ if(e.key==='Enter'&&document.activeElement===photo)photo.click()
+}
+show(0)
+</script></body></html>

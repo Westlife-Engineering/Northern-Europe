@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>挪威印象 · Impressions of Norway</title>
+<style>
+@font-face{font-family:Nord;src:url("type/EB-regular.ttf")}
+@font-face{font-family:FjordSerif;src:url("type/NotoSC-300.ttf");font-weight:300}
+@font-face{font-family:CJK;src:url("type/NotoSansCJKsc-Regular.otf")}
+:root{color-scheme:dark;--fg:#e7eae4;--muted:#a1b1af;--line:#3a4547;--tint:#e4cf9b}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1517;color:var(--fg);font:15px/1.55 CJK,system-ui,sans-serif}
+main{width:min(90%,1464px);margin:auto;padding:2.6vw 0 3rem}
+header,footer,.tools,.links,.row,.panel{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}
+header{padding:0 0 20px}
+h1{margin:0;font:300 clamp(25px,2.26vw,36px)/1.3 FjordSerif,CJK,serif;letter-spacing:.23em}
+h1 span{margin-left:1.1em;font:400 clamp(20px,1.75vw,30px) Nord,Georgia,serif;letter-spacing:.016em;color:#abbab8}
+.label,.number,time,small{color:var(--muted);font:13px/1.6 ui-monospace,monospace;letter-spacing:.06em}
+.label{font-family:Nord,serif;letter-spacing:.15em;font-size:16px}
+button,a{touch-action:manipulation;color:inherit}
+button{font:inherit;border:0;background:none;padding:0;text-align:left;cursor:pointer}
+a{text-decoration-line:underline;text-decoration-thickness:1px;text-decoration-color:#687576;text-underline-offset:5px}
+button:hover,a:hover,:focus-visible,button.selected,button.selected time{color:var(--tint)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 232px;gap:clamp(20px,2.1vw,38px)}
+video{width:100%;height:auto;display:block;aspect-ratio:16/9;background:#050809}
+.side{display:grid;grid-template-rows:repeat(8,1fr)}
+.side button{border-top:1px solid var(--line);width:100%;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:18px;min-height:48px}
+.side button:last-child{border-bottom:1px solid var(--line)}
+.side b{font:400 19px/1.08 Nord,Georgia,serif;display:block}
+.side span{font-size:13px}
+.tools{font-size:14px;padding:18px 0 27px}
+.links{gap:24px}
+.tools p,footer p{padding:0;margin:0;color:var(--muted);font-size:13px}
+section{border-top:1px solid var(--line);padding:24px 0}
+h2{font:400 19px/1.4 CJK,sans-serif;letter-spacing:.14em;margin:0}
+h2 em{font:400 19px Nord,Georgia,serif;color:var(--muted);letter-spacing:.02em;margin-left:.7em}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:20px 12px;margin-top:20px}
+.gallery img{width:100%;aspect-ratio:16/9;display:block;object-fit:cover;background:#1c272a}
+.gallery button span{display:block;font:14px/1.6 Nord,Georgia,serif;letter-spacing:.05em;margin-top:7px}
+.gallery button:hover img, .gallery button:focus-visible img{outline:1px solid var(--tint);outline-offset:3px}
+.gallery small{font-size:10px;margin-right:.7em}
+audio{height:38px;max-width:100%;width:min(420px,100%)}
+.panel{margin-top:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px}
+dialog{margin:0;position:fixed;inset:0;width:100vw;max-width:none;height:100dvh;max-height:none;border:0;padding:0 2vw 1rem;background:#080e10;color:var(--fg);overflow:auto}
+dialog::backdrop{background:#080e10}
+dialog .row{min-height:64px;position:sticky;top:0;background:#080e10}
+dialog img{display:block;width:100%;height:calc(100dvh - 82px);object-fit:contain;cursor:zoom-in}
+dialog img.large{cursor:zoom-out;max-width:none;width:auto;height:auto}
+dialog button{font-size:17px}
+#exit{font-size:24px}
+#unavailable{padding:22px;background:#161f20}
+@media(max-width:1150px){.stage{display:block}.side{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(2,1fr);gap:0 12px;margin-top:12px}.side button{gap:8px;min-height:63px}.side button:last-child{border-bottom:0}.gallery{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:760px){main{padding-top:25px}header{gap:8px}.side{grid-template-columns:repeat(2,1fr)}.side b{font-size:17px}.side button{gap:10px}.side time{font-size:11px}.gallery{grid-template-columns:repeat(2,1fr)}.tools,.links{gap:15px}h1 span{display:block;margin:6px 0 0}header .label{font-size:13px}dialog .row{gap:12px;padding:10px}dialog .row small{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>挪威印象<span lang="en">Impressions of Norway</span></h1><span class="label">VØRINGSFOSSEN　 /　 FLÅM</span></header>
+<div class="stage">
+<div>
+<video id="movie" aria-label="挪威印象 · 1080p" controls playsinline preload="metadata" poster="previews/cover.jpg" src="Impressions-of-Norway_1080p.mp4"></video>
+<div hidden id="unavailable">浏览器无法解码这份视频。可用下方链接在本机播放器中打开影片。</div>
+</div>
+<nav id="shots" class="side" aria-label="跳到镜头"></nav>
+</div>
+<div class="tools"><div class="links">
+<a href="Impressions-of-Norway_1080p.mp4">1080p · H.264</a>
+<a href="Impressions-of-Norway_4K-HEVC.mp4">4K · HEVC</a>
+<a href="Impressions-of-Norway_4K-ProRes.mov">4K · ProRes 422 HQ</a>
+</div><p>50 秒 　 24 fps 　 1,200 帧 　 立体声</p></div>
+<section><div class="row"><h2>剧照<em>Stills</em></h2><small>3840 × 2160　·　RGB 16-bit</small></div>
+<div id="prints" class="gallery"></div></section>
+<section>
+<div class="row"><h2>回弯<em>On the Verge</em></h2><audio id="music" controls preload="none" src="audio/On-the-Verge_Music.wav" aria-label="配乐 回弯"></audio></div>
+<div class="panel"><div class="links"><a href="audio/On-the-Verge_Music.wav">原创配乐</a><a href="audio/Impressions-of-Norway_Ambience.wav">环境声</a><a href="audio/Impressions-of-Norway_Mix.wav">混音</a><a href="audio/On-the-Verge.mid">MIDI</a><a href="audio/On-the-Verge.csv">音符表</a></div><small>48 kHz　·　24-bit PCM</small></div></section>
+<footer><p>Blender · Cycles　 地形 © Kartverket via Mapterhorn · Copernicus DEM　 地图 © OpenStreetMap contributors</p>
+<div class="links"><a href="scenes/">Blender 场景</a><a href="project/Norway-Sources.tar.gz" download>动画源码</a><a href="project/说明.md">工程说明</a><a href="来源与许可.md">来源与许可</a></div></footer>
+</main>
+<dialog id="panel" aria-label="全幅剧照">
+<div class="row"><div><span id="name"></span>　<small>点图切换原尺寸</small></div>
+<div class="links"><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button>
+<a id="full" target="_blank" rel="noopener">PNG</a><button id="exit" aria-label="关闭">×</button></div></div>
+<img id="photo" alt=""></dialog>
+<script>
+const by=id=>document.getElementById(id),movie=by("movie"),music=by("music"),panel=by('panel'),photo=by('photo')
+movie.addEventListener('error',()=>{by('unavailable').hidden=false})
+movie.addEventListener("play",()=>music.pause())
+music.addEventListener("play",()=>movie.pause())
+const pad=(i,n=2)=>('000'+i).slice(-n),stamp=f=>pad(Math.floor((f-1)/24))+'.'+pad(Math.round((f-1)%24/24*100))
+const shots=[[1,'Fossli','临崖'],[175,'Vøringsfossen','沿着水流落下'],[349,'Måbødalen','双瀑与深谷'],[529,'Flåmselvi','石后的水声'],[661,'Lunden','花草间'],[721,'Brekkefossen','过红屋，抬头'],[873,'Flåmsbana','绿皮列车'],[997,'Haugen bru','河湾停步']]
+const buttons=shots.map(([f,name,cn])=>{
+ const b=document.createElement('button')
+ b.innerHTML='<time>'+stamp(f)+'</time><span><b>'+name+'</b>'+cn+'</span>'
+ b.onclick=()=>{movie.currentTime=(f-.995)/24; movie.play().catch(()=>{by('unavailable').hidden=false})}
+ by('shots').append(b);return b
+})
+function mark(){const n=1+movie.currentTime*24;buttons.forEach((b,i)=>b.classList.toggle('selected',shots[i][0]<=n&&(!shots[i+1]||shots[i+1][0]>n)))}
+movie.ontimeupdate=mark;mark()
+const prints=[29,106,132,175,342,388,415,528,577,706,721,742,775,795,869,917,997,1129]
+let selected=0
+function view(i){
+ movie.pause();selected=(i+prints.length)%prints.length
+ const f=prints[selected],p=pad(f,4)
+ const desc=shots.filter(s=>s[0]<=f).pop()[1]+'　'+stamp(f)+' s　·　F'+p
+ by('name').textContent=desc;photo.classList.remove('large')
+ by('full').href=photo.src='frames/'+p+'.png';photo.alt=desc
+ if(!panel.open)panel.showModal()
+ panel.scrollTop=panel.scrollLeft=0
+}
+prints.forEach((f,i)=>{
+ const b=document.createElement('button'), p=pad(f,4)
+ b.innerHTML='<img loading="lazy" src="previews/'+p+'.jpg" alt=""><span><small>'+p+'</small>'+shots.filter(x=>x[0]<=f).pop()[1]+'</span>'
+ b.onclick=()=>view(i);by('prints').append(b)
+})
+photo.onclick=e=>{
+ const r=photo.getBoundingClientRect(),k=Math.min(r.width/3840,r.height/2160)
+ const x=(e.clientX-r.left-r.width*.5)/k+1920,y=(e.clientY-r.top-r.height*.5)/k+1080
+ const large=photo.classList.toggle('large')
+ panel.scrollLeft=large?x-panel.clientWidth/2:0
+ panel.scrollTop=large?y-panel.clientHeight/2:0
+}
+by('exit').onclick=()=>panel.close()
+by('prev').onclick=()=>view(selected-1)
+by('next').onclick=()=>view(selected+1)
+panel.onkeydown=e=>{if(e.key==='ArrowLeft')view(selected-1);if(e.key==='ArrowRight')view(selected+1)}
+</script>
+</body></html>
